@@ -21,7 +21,9 @@ jobs:
 
       - name: Draw contribution history
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.PROFILE_READ_TOKEN || github.token }}
+          PROFILE_AUTH: ${{ secrets.PROFILE_READ_TOKEN != '' && 'owner' || 'workflow' }}
+          PRIVATE_ACTIVITY: ${{ secrets.PRIVATE_ACTIVITY }}
         run: python3 scripts/activity.py
 
       - name: Publish changed artwork

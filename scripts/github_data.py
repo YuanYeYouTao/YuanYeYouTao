@@ -1,6 +1,7 @@
 """Read the profile calendar and public, non-fork repository totals via gh."""
 
 import json
+import os
 import subprocess
 from collections import Counter
 
@@ -8,6 +9,11 @@ QUERY = """
 query($endCursor: String) {
   user(login: "YuanYeYouTao") {
     contributionsCollection {
+      hasAnyRestrictedContributions
+      commitContributionsByRepository(maxRepositories:100) { repository { isPrivate } }
+      pullRequestContributionsByRepository(maxRepositories:100) { repository { isPrivate } }
+      issueContributionsByRepository(maxRepositories:100) { repository { isPrivate } }
+      pullRequestReviewContributionsByRepository(maxRepositories:100) { repository { isPrivate } }
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
@@ -34,19 +40,26 @@ query($endCursor: String) {
 
 def fetch() -> dict:
     """Use GitHub's default contribution window, as visible to the current token."""
-    pages = json.loads(subprocess.check_output([
-        "gh", "api", "graphql", "--paginate", "--slurp", "-f", f"query={QUERY}",
-    ]))
+    pages = json.loads(
+        subprocess.check_output(
+            [
+                "gh",
+                "api",
+                "graphql",
+                "--paginate",
+                "--slurp",
+                "-f",
+                f"query={QUERY}",
+            ]
+        )
+    )
     history = pages[0]["data"]["user"]["contributionsCollection"]
-    repos = [
-        repo for page in pages
-        for repo in page["data"]["user"]["repositories"]["nodes"]
-    ]
+    repos = [repo for page in pages for repo in page["data"]["user"]["repositories"]["nodes"]]
     languages = Counter()
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             languages[edge["node"]["name"]] += edge["size"]
-    return {
+    stats = {
         "days": [
             (day["date"], day["contributionCount"])
             for week in history["contributionCalendar"]["weeks"]
@@ -59,7 +72,31 @@ def fetch() -> dict:
         "stars": sum(repo["stargazerCount"] for repo in repos),
         "repos": len(repos),
         "languages": dict(languages.most_common()),
-        "primary": dict(Counter(
-            r["primaryLanguage"]["name"] for r in repos if r["primaryLanguage"]
-        ).most_common()),
+        "primary": dict(
+            Counter(r["primaryLanguage"]["name"] for r in repos if r["primaryLanguage"]).most_common()
+        ),
     }
+
+    has_private = history["hasAnyRestrictedContributions"] or any(
+        entry["repository"]["isPrivate"]
+        for key, groups in history.items()
+        if key.endswith("ByRepository")
+        for entry in groups
+    )
+    if os.environ.get("PROFILE_AUTH") == "owner":
+        if not has_private and os.environ.get("PRIVATE_ACTIVITY"):
+            raise ValueError("Cannot verify private visibility with the configured profile reader")
+        stats["official_private"] = has_private
+    elif snapshot := os.environ.get("PRIVATE_ACTIVITY"):
+        if has_private:
+            raise ValueError("GitHub already includes private activity; remove the local supplement")
+        private = json.loads(snapshot)
+        daily = dict(stats["days"])
+        for key in ("commits", "prs", "issues", "reviews"):
+            for day, count in private[key].items():
+                if day in daily:
+                    daily[day] += count
+                    stats[key] += count
+        stats["days"] = list(daily.items())
+        stats["private_as_of"] = private["as_of"]
+    return stats

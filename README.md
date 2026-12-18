@@ -1,23 +1,22 @@
-<p><img src="./assets/yuanye.webp" width="100%" alt="遠野 · YuanYeYouTao"></p>
+<p><img src="./assets/grasslands.png" width="100%" alt="The hero, Anulis and their companions in the flower fields of ASTLIBRA Revision"></p>
 
-I’m **遠野**, an independent developer and a medical AI research assistant at Central South University.<br>
-I love music, math, and anime. I’m building [**Yuki**](https://github.com/YuanYeYouTao/Yuki), an AI agent who remembers people and unfinished work.
+<p align="center"><em>How much can we leave unsaid?</em></p>
 
-我是 **遠野**，独立开发者，在中南大学做医学 AI 研究助理。喜欢音乐、数学和二次元。<br>
-我在做开源 AI Agent [**Yuki**](https://github.com/YuanYeYouTao/Yuki)。她记得和谁聊过什么，也能接着做上次没做完的事。
+I’m **YuanYeYouTao**, a developer focused on AI agents and backend systems. I graduated from Fuzhou University’s Department of Mathematics and now work on medical AI as a research assistant at Central South University.
 
-<p align="center">
-  <em>How much can we leave unsaid?</em><br>
-  等我们足够熟悉了，有多少事可以不说就懂？
-</p>
+I’m building [**Yuki**](https://github.com/YuanYeYouTao/Yuki), an open-source AI agent I use every day. I want to ask her to look into a bug, chat about music for a while, then pick up the thread hours later with just *“What did you find?”*
+
+That’s why I’m interested in how agents remember people, juggle tasks, and decide what to keep in context.
+
+I love music, math, anime, and the flower fields of *ASTLIBRA Revision*.
 
 <p>
 <a href="https://github.com/YuanYeYouTao/YuanYeYouTao/tree/profile-stats">
   <picture>
     <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/YuanYeYouTao/YuanYeYouTao/profile-stats/activity-mobile.svg">
-    <img width="100%" alt="GitHub contributions, commits, pull requests, issues, stars, streaks and languages" src="https://raw.githubusercontent.com/YuanYeYouTao/YuanYeYouTao/profile-stats/activity.svg">
+    <img width="100%" alt="Activity rank, GitHub contributions and achievements" src="https://raw.githubusercontent.com/YuanYeYouTao/YuanYeYouTao/profile-stats/activity.svg">
   </picture>
 </a>
 </p>
 
-<p align="center"><a href="https://github.com/YuanYeYouTao/Yuki">Yuki</a>　·　<a href="https://github.com/YuanYeYouTao/YuanYeYouTao/tree/profile-stats">Activity</a>　·　<a href="mailto:heheeryila@gmail.com">Email</a></p>
+<p align="center"><a href="https://github.com/YuanYeYouTao/Yuki">Yuki</a> &nbsp; · &nbsp; <a href="https://github.com/YuanYeYouTao/YuanYeYouTao/tree/profile-stats">Activity log</a> &nbsp; · &nbsp; <a href="mailto:heheeryila@gmail.com">Email</a></p>
