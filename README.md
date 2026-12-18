@@ -1,4 +1,4 @@
-<p><img src="./assets/grasslands.png" width="100%" alt="The hero, Anulis and their companions in the flower fields of ASTLIBRA Revision"></p>
+<p><a href="https://yuanyeyoutao.github.io/"><img src="./assets/grasslands.png" width="100%" alt="Visit YuanYeYouTao’s website — the hero, Anulis and their companions in the flower fields of ASTLIBRA Revision"></a></p>
 
 <p align="center"><em>How much can we leave unsaid?</em></p>
 
@@ -19,4 +19,4 @@ I love music, math, anime, and the flower fields of *ASTLIBRA Revision*.
 </a>
 </p>
 
-<p align="center"><a href="https://github.com/YuanYeYouTao/Yuki">Yuki</a> &nbsp; · &nbsp; <a href="https://github.com/YuanYeYouTao/YuanYeYouTao/tree/profile-stats">Activity log</a> &nbsp; · &nbsp; <a href="mailto:heheeryila@gmail.com">Email</a></p>
+<p align="center"><a href="https://yuanyeyoutao.github.io/">Website</a> &nbsp; · &nbsp; <a href="https://github.com/YuanYeYouTao/Yuki">Yuki</a> &nbsp; · &nbsp; <a href="https://github.com/YuanYeYouTao/YuanYeYouTao/tree/profile-stats">Activity log</a> &nbsp; · &nbsp; <a href="mailto:heheeryila@gmail.com">Email</a></p>
