@@ -1,0 +1,4 @@
+__pycache__/
+# Generated files are published separately to the profile-stats branch.
+/assets/activity*.svg
+/assets/README.md
