@@ -6,7 +6,7 @@
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,386 | 3,161 | 934 | 188 | 85 |
+| 4,394 | 3,169 | 934 | 188 | 85 |
 
 Includes an estimate of private activity through 2026-12-18. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -51,16 +51,16 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 22,545,733 | 94.90% | 4 |
-| TypeScript | 887,782 | 3.74% | 1 |
-| CSS | 109,562 | 0.46% | 0 |
+| Python | 22,583,598 | 94.35% | 4 |
+| TypeScript | 933,072 | 3.90% | 1 |
+| CSS | 145,509 | 0.61% | 0 |
+| Astro | 77,942 | 0.33% | 1 |
 | C++ | 56,702 | 0.24% | 1 |
 | Vue | 35,229 | 0.15% | 1 |
 | Swift | 35,226 | 0.15% | 0 |
 | Shell | 33,811 | 0.14% | 0 |
-| Astro | 20,873 | 0.09% | 1 |
+| JavaScript | 15,343 | 0.06% | 0 |
 | PowerShell | 13,902 | 0.06% | 0 |
-| JavaScript | 13,630 | 0.06% | 0 |
 | Dockerfile | 4,348 | 0.02% | 0 |
 | Mako | 580 | 0.00% | 0 |
 | HTML | 435 | 0.00% | 0 |
