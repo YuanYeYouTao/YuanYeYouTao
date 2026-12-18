@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 406" width="400" height="406" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">GitHub activity from Dec 14, 2025 to Dec 18, 2026</title>
+
+<defs>
+  <linearGradient id="sky" x2="1" y2="0.4">
+    <stop stop-color="#091934"/>
+    <stop offset="0.64" stop-color="#122951"/>
+    <stop offset="1" stop-color="#182b4c"/>
+  </linearGradient>
+  <linearGradient id="sea">
+    <stop stop-color="#709dff"/>
+    <stop offset=".54" stop-color="#83d7ff"/>
+    <stop offset=".78" stop-color="#ffdcab"/>
+    <stop offset="1" stop-color="#ff9d75"/>
+  </linearGradient>
+</defs>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+  .num{font-family:Georgia,'Times New Roman',serif;font-variant-numeric:lining-nums}
+</style>
+<rect width="400" height="406" rx="13" fill="url(#sky)"/>
+<text x="22" y="42" font-size="31" text-anchor="start" fill="#fff9ed" class="num">3,430</text>
+<text x="22" y="63" font-size="15" text-anchor="start" fill="#bbcee6" class="">Contributions</text>
+<text x="378" y="48" font-size="14" text-anchor="end" fill="#bbcee6" class="">Dec 14, 2025  –  Dec 18, 2026</text>
+<text x="22" y="198" font-size="26" text-anchor="start" fill="#fff9ed" class="num">2,465</text>
+<text x="22" y="219" font-size="14" text-anchor="start" fill="#bbcee6" class="">Commits</text>
+<text x="112.5" y="198" font-size="26" text-anchor="start" fill="#fff9ed" class="num">759</text>
+<text x="112.5" y="219" font-size="14" text-anchor="start" fill="#bbcee6" class="">PRs</text>
+<text x="203" y="198" font-size="26" text-anchor="start" fill="#fff9ed" class="num">188</text>
+<text x="203" y="219" font-size="14" text-anchor="start" fill="#bbcee6" class="">Issues</text>
+<text x="293.5" y="198" font-size="26" text-anchor="start" fill="#ffcc8c" class="num">41</text>
+<text x="293.5" y="219" font-size="14" text-anchor="start" fill="#bbcee6" class="">Stars · total</text>
+<path d="M22.5,112v.1M25.4,112v.1M28.3,112v.1M31.1,112v.1M34.0,112v.1M36.9,112v.1M39.8,112v.1M42.7,112v.1M45.6,112v.1M48.5,112v.1M51.3,112v.1M54.2,112v.1M57.1,112v.1M60.0,112v.1M62.9,112v.1M65.8,112v.1M68.7,112v.1M71.6,112v.1M74.4,112v.1M77.3,112v.1M80.2,112v.1M83.1,112v.1M86.0,112v.1M88.9,112v.1M91.8,112v.1M94.6,112v.1M97.5,112v.1M100.4,112v.1M103.3,112v.1M106.2,112v.1M109.1,112v.1M112.0,112v.1M114.8,112v.1M117.7,112v.1M120.6,112v.1M123.5,112v.1M126.4,112v.1M129.3,112v.1M132.2,112v.1M135.1,112v.1M137.9,112v.1M140.8,112v.1M143.7,112v.1M149.5,112v.1M152.4,112v.1M155.3,112v.1M158.1,112v.1M163.9,112v.1M166.8,112v.1M169.7,112v.1M172.6,112v.1M175.5,112v.1M178.4,112v.1M181.2,112v.1M184.1,112v.1M187.0,112v.1M192.8,112v.1M195.7,112v.1M198.6,112v.1M201.4,112v.1M204.3,112v.1M207.2,112v.1M210.1,112v.1M213.0,112v.1M215.9,112v.1M218.8,112v.1M221.6,112v.1M224.5,112v.1M227.4,112v.1M230.3,112v.1M233.2,112v.1M236.1,112v.1M273.6,112v.1M279.4,112v.1M288.0,112v.1M360.2,112v.1" stroke="#627ca6" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M146.6,104.8v14.3M161.0,107.5v9.0M189.9,107.5v9.0M234.2,107.5v9.0M235.1,98.4v27.1M237.0,101.5v21.0M238.0,103.0v18.1M239.0,103.0v18.1M239.9,100.3v23.4M240.9,95.8v32.4M241.9,97.7v28.7M242.8,93.1v37.7M243.8,99.3v25.4M244.7,99.3v25.4M245.7,92.8v38.4M246.7,107.5v9.0M247.6,92.8v38.4M248.6,95.3v33.5M249.6,101.5v21.0M250.5,97.0v30.0M251.5,101.5v21.0M252.4,99.3v25.4M253.4,101.5v21.0M254.4,103.0v18.1M255.3,90.3v43.5M256.3,97.7v28.7M257.2,89.2v45.6M258.2,93.1v37.7M259.2,91.3v41.5M260.1,89.0v46.0M261.1,89.2v45.6M262.1,94.3v35.3M263.0,86.1v51.8M264.9,101.5v21.0M266.9,107.5v9.0M267.8,104.8v14.3M269.8,98.4v27.1M270.7,104.8v14.3M271.7,107.5v9.0M272.6,107.5v9.0M274.6,107.5v9.0M275.5,103.0v18.1M276.5,100.3v23.4M280.3,103.0v18.1M281.3,86.5v51.0M282.3,93.9v36.2M283.2,85.1v53.9M284.2,88.4v47.1M285.2,84.6v54.9M286.1,90.5v43.0M287.1,93.9v36.2M290.9,107.5v9.0M291.9,92.5v39.1M292.8,92.5v39.1M293.8,85.4v53.2M294.8,86.9v50.2M295.7,88.6v46.8M296.7,91.0v42.0M297.7,97.0v30.0M298.6,89.8v44.4M299.6,90.7v42.5M300.5,83.3v57.3M301.5,103.0v18.1M302.5,88.8v46.4M303.4,90.3v43.5M304.4,94.3v35.3M305.4,89.2v45.6M306.3,90.3v43.5M307.3,92.1v39.7M308.2,92.5v39.1M309.2,92.5v39.1M310.2,92.5v39.1M311.1,90.5v43.0M312.1,90.0v43.9M313.1,92.5v39.1M314.0,88.1v47.8M315.0,87.8v48.5M315.9,90.5v43.0M316.9,91.3v41.5M317.9,84.6v54.9M318.8,85.3v53.4M319.8,85.7v52.5M320.8,90.0v43.9M321.7,95.8v32.4M322.7,84.9v54.3M323.6,82.5v59.0M324.6,83.4v57.2M325.6,86.0v52.1M326.5,92.5v39.1M327.5,92.5v39.1M328.4,98.4v27.1M329.4,85.0v54.1M330.4,89.0v46.0M331.3,81.3v61.3M332.3,87.6v48.8M333.3,97.0v30.0M334.2,86.5v51.0M335.2,107.5v9.0M336.1,104.8v14.3M337.1,92.5v39.1M338.1,91.5v40.9M339.0,93.5v37.0M340.0,90.5v43.0M341.0,88.6v46.8M341.9,89.6v44.8M342.9,91.3v41.5M343.8,93.5v37.0M344.8,94.8v34.4M345.8,96.4v31.3M346.7,94.8v34.4M347.7,96.4v31.3M348.7,93.9v36.2M349.6,92.8v38.4M350.6,88.3v47.5M351.5,90.0v43.9M352.5,88.3v47.5M353.5,84.5v55.1M354.4,104.8v14.3M355.4,103.0v18.1M357.3,101.5v21.0M361.2,99.3v25.4M363.1,92.5v39.1M365.0,98.4v27.1M366.0,76.0v72.0M366.9,87.8v48.5M367.9,81.6v60.9M368.9,88.3v47.5M369.8,91.3v41.5M370.8,97.7v28.7M371.7,97.7v28.7M372.7,87.5v49.1M373.7,92.8v38.4M374.6,95.3v33.5M375.6,89.0v46.0M376.6,87.2v49.7M377.5,89.4v45.2" stroke="url(#sea)" stroke-width="0.65" stroke-linecap="round"/>
+<text x="22" y="260" font-size="16" text-anchor="start" fill="#bbcee6" class="">Active days</text>
+<text x="378" y="260" font-size="16" text-anchor="end" fill="#fff9ed" class="">136 days</text>
+<text x="22" y="285" font-size="16" text-anchor="start" fill="#bbcee6" class="">Current streak</text>
+<text x="378" y="285" font-size="16" text-anchor="end" fill="#fff9ed" class="">14 days</text>
+<text x="22" y="310" font-size="16" text-anchor="start" fill="#bbcee6" class="">Longest streak</text>
+<text x="378" y="310" font-size="16" text-anchor="end" fill="#fff9ed" class="">68 days</text>
+<rect x="22.0" y="335" width="337.8" height="4" fill="#83cffe"/>
+<circle cx="26" cy="361" r="4" fill="#83cffe"/>
+<text x="37" y="366" font-size="13" text-anchor="start" fill="#fff9ed" class="">Python 94.9%</text>
+<rect x="359.8" y="335" width="13.3" height="4" fill="#ffcc8c"/>
+<circle cx="148" cy="361" r="4" fill="#ffcc8c"/>
+<text x="159" y="366" font-size="13" text-anchor="start" fill="#fff9ed" class="">TypeScript 3.7%</text>
+<rect x="373.1" y="335" width="4.9" height="4" fill="#c2b5fe"/>
+<circle cx="298" cy="361" r="4" fill="#c2b5fe"/>
+<text x="309" y="366" font-size="13" text-anchor="start" fill="#fff9ed" class="">Other 1.4%</text>
+<text x="378" y="389" font-size="13" text-anchor="end" fill="#bbcee6" class="">11 public repos · excluding forks</text>
+</svg>
