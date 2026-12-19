@@ -1,0 +1,63 @@
+@media (prefers-reduced-motion: no-preference) {
+  .tick { animation: show var(--hold) var(--at); }
+  .result { animation: settle 1ms var(--at) step-end backwards; }
+  @keyframes show { from, to { opacity: 1; } }
+  @keyframes settle { from { opacity: 0; } to { opacity: 1; } }
+  .seal { animation: stamp 470ms cubic-bezier(.21,.72,.28,1) backwards; }
+  .feathers { animation: spread 360ms 180ms ease-out backwards; }
+  .stat { animation: arrive 335ms var(--at) ease-out backwards; }
+  .cell { animation: charge 125ms var(--at) ease-out backwards; }
+  .light { animation: flash 220ms var(--at) ease-out backwards; }
+  .twinkle { animation: star 490ms var(--at) ease-out backwards; }
+  .shine { animation: glint 590ms var(--at) ease-in-out backwards; }
+  .days { animation: rise 275ms var(--at) ease-out backwards; }
+  .balance { animation: weigh 810ms 660ms ease-out backwards; }
+  .relic { animation: stamp 355ms var(--at) ease-out backwards; }
+  @keyframes stamp {
+    0% { opacity: .25; transform: translateY(-5px) scale(1.23); }
+    54% { opacity: 1; transform: translateY(1px) scale(.94); }
+    78% { transform: translateY(-1px) scale(1.04); }
+    100% { transform: none; }
+  }
+  @keyframes spread {
+    from { opacity: 0; transform: translateX(-28px) rotate(20deg); }
+    73% { opacity: 1; transform: translateX(3px) rotate(-4deg); }
+    to { transform: none; }
+  }
+  @keyframes arrive {
+    from { opacity: .25; transform: translateY(8px); }
+    72% { opacity: 1; transform: translateY(-2px); }
+    to { transform: none; }
+  }
+  @keyframes charge {
+    from { opacity: 0; transform: scaleY(.3); }
+    22% { opacity: 1; transform: scaleY(1.12); }
+    to { transform: none; }
+  }
+  @keyframes flash {
+    0%, 100% { opacity: 0; }
+    12% { opacity: .95; }
+  }
+  @keyframes star {
+    0% { opacity: 0; transform: scale(.1) rotate(-36deg); }
+    32% { opacity: 1; transform: scale(1.25); }
+    100% { opacity: 0; transform: translateY(-6px) scale(.15) rotate(36deg); }
+  }
+  @keyframes glint {
+    0% { opacity: 0; transform: translateX(-89px); }
+    30%, 60% { opacity: .65; }
+    100% { opacity: 0; transform: translateX(89px); }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: scaleY(.08); }
+    78% { opacity: 1; transform: scaleY(1.08); }
+    to { transform: none; }
+  }
+  @keyframes weigh {
+    0% { transform: rotate(-14deg); }
+    36% { transform: rotate(9deg); }
+    66% { transform: rotate(-4deg); }
+    85% { transform: rotate(1deg); }
+    100% { transform: none; }
+  }
+}
