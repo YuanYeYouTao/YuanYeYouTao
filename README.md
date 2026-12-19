@@ -6,7 +6,7 @@
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,533 | 3,306 | 936 | 188 | 85 |
+| 4,534 | 3,307 | 936 | 188 | 85 |
 
 Includes an estimate of private activity through 2026-12-19. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -14,7 +14,7 @@ The current day stays open until the calendar advances. The sparkline shows dail
 
 ## Activity rank · S
 
-From 2025-12-21 through 2026-12-19, I earned **582.66 XP** or **11.21 XP per week**.
+From 2025-12-21 through 2026-12-19, I earned **582.79 XP** or **11.21 XP per week**.
 This personal scale tracks consistency over the last 52 weeks. It's independent of popularity and has no global leaderboard.
 
 Daily XP = min(5, log₂(1 + contributions)). Days with 1, 3, 7, 15 and 31 contributions earn 1, 2, 3, 4 and 5 XP.
@@ -51,12 +51,12 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 22,585,645 | 93.66% | 4 |
-| TypeScript | 954,052 | 3.96% | 1 |
-| CSS | 161,143 | 0.67% | 0 |
-| JavaScript | 126,914 | 0.53% | 1 |
-| Astro | 106,900 | 0.44% | 0 |
-| C++ | 56,702 | 0.24% | 1 |
+| Python | 22,593,193 | 93.59% | 4 |
+| TypeScript | 954,052 | 3.95% | 1 |
+| CSS | 170,219 | 0.71% | 0 |
+| JavaScript | 134,600 | 0.56% | 1 |
+| Astro | 107,316 | 0.44% | 0 |
+| C++ | 56,702 | 0.23% | 1 |
 | Vue | 35,229 | 0.15% | 1 |
 | Swift | 35,226 | 0.15% | 0 |
 | Shell | 33,811 | 0.14% | 0 |
