@@ -2,11 +2,11 @@
 
 ![Activity](./activity.svg)
 
-2025-12-21 – 2026-12-20 · 156 active days · 23 days in the current streak · 68 days in the longest streak
+2025-12-21 – 2026-12-20 · 157 active days · 24 days in the current streak · 68 days in the longest streak
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,535 | 3,308 | 936 | 188 | 85 |
+| 4,537 | 3,309 | 937 | 188 | 85 |
 
 Includes an estimate of private activity through 2026-12-20. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -14,7 +14,7 @@ The current day stays open until the calendar advances. The sparkline shows dail
 
 ## Activity rank · S
 
-From 2025-12-22 through 2026-12-20, I earned **582.90 XP** or **11.21 XP per week**.
+From 2025-12-22 through 2026-12-20, I earned **584.49 XP** or **11.24 XP per week**.
 This personal scale tracks consistency over the last 52 weeks. It's independent of popularity and has no global leaderboard.
 
 Daily XP = min(5, log₂(1 + contributions)). Days with 1, 3, 7, 15 and 31 contributions earn 1, 2, 3, 4 and 5 XP.
@@ -51,8 +51,8 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 22,593,584 | 91.95% | 4 |
-| TypeScript | 954,291 | 3.88% | 1 |
+| Python | 22,653,183 | 91.97% | 4 |
+| TypeScript | 954,291 | 3.87% | 1 |
 | JavaScript | 509,721 | 2.07% | 1 |
 | CSS | 223,754 | 0.91% | 0 |
 | Astro | 110,328 | 0.45% | 0 |
