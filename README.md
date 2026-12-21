@@ -51,9 +51,9 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 22,653,183 | 91.97% | 4 |
-| TypeScript | 954,291 | 3.87% | 1 |
-| JavaScript | 509,721 | 2.07% | 1 |
+| Python | 22,741,444 | 92.00% | 4 |
+| TypeScript | 954,291 | 3.86% | 1 |
+| JavaScript | 509,721 | 2.06% | 1 |
 | CSS | 223,754 | 0.91% | 0 |
 | Astro | 110,328 | 0.45% | 0 |
 | C++ | 56,702 | 0.23% | 1 |
