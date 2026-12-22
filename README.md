@@ -2,11 +2,11 @@
 
 ![Activity](./activity.svg)
 
-2025-12-21 – 2026-12-21 · 158 active days · 25 days in the current streak · 68 days in the longest streak
+2025-12-21 – 2026-12-22 · 159 active days · 26 days in the current streak · 68 days in the longest streak
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,567 | 3,327 | 945 | 188 | 89 |
+| 4,576 | 3,333 | 946 | 190 | 89 |
 
 Includes an estimate of private activity through 2026-12-21. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -14,7 +14,7 @@ The current day stays open until the calendar advances. The sparkline shows dail
 
 ## Activity rank · S
 
-From 2025-12-23 through 2026-12-21, I earned **590.72 XP** or **11.36 XP per week**.
+From 2025-12-24 through 2026-12-22, I earned **593.30 XP** or **11.41 XP per week**.
 This personal scale tracks consistency over the last 52 weeks. It's independent of popularity and has no global leaderboard.
 
 Daily XP = min(5, log₂(1 + contributions)). Days with 1, 3, 7, 15 and 31 contributions earn 1, 2, 3, 4 and 5 XP.
