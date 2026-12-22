@@ -8,7 +8,7 @@
 |---:|---:|---:|---:|---:|
 | 4,576 | 3,333 | 946 | 190 | 89 |
 
-Includes an estimate of private activity through 2026-12-21. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
+Includes an estimate of private activity through 2026-12-22. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
 The current day stays open until the calendar advances. The sparkline shows daily activity on a logarithmic scale.
 
