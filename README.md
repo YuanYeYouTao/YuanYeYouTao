@@ -6,7 +6,7 @@
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,905 | 3,590 | 1,004 | 201 | 90 |
+| 4,939 | 3,623 | 1,005 | 201 | 90 |
 
 Includes an estimate of private activity through 2026-12-29. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -51,10 +51,10 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 24,705,463 | 92.59% | 4 |
-| TypeScript | 954,291 | 3.58% | 1 |
-| JavaScript | 509,721 | 1.91% | 1 |
-| CSS | 223,754 | 0.84% | 0 |
+| Python | 24,996,193 | 92.67% | 4 |
+| TypeScript | 954,291 | 3.54% | 1 |
+| JavaScript | 509,721 | 1.89% | 1 |
+| CSS | 223,754 | 0.83% | 0 |
 | Astro | 110,328 | 0.41% | 0 |
 | C++ | 56,702 | 0.21% | 1 |
 | Vue | 35,229 | 0.13% | 1 |
