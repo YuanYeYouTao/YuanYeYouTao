@@ -6,15 +6,15 @@
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 4,953 | 3,629 | 1,012 | 202 | 90 |
+| 4,978 | 3,651 | 1,015 | 202 | 90 |
 
-Includes an estimate of private activity through 2026-12-29. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
+Includes an estimate of private activity through 2026-12-30. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
 The current day stays open until the calendar advances. The sparkline shows daily activity on a logarithmic scale.
 
 ## Activity rank · S
 
-From 2026-01-01 through 2026-12-30, I earned **633.84 XP** or **12.19 XP per week**.
+From 2026-01-01 through 2026-12-30, I earned **634.46 XP** or **12.20 XP per week**.
 This personal scale tracks consistency over the last 52 weeks. It's independent of popularity and has no global leaderboard.
 
 Daily XP = min(5, log₂(1 + contributions)). Days with 1, 3, 7, 15 and 31 contributions earn 1, 2, 3, 4 and 5 XP.
@@ -51,15 +51,15 @@ Language counts are current totals. Primary language counts omit unclassified re
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 25,008,025 | 92.67% | 4 |
-| TypeScript | 954,291 | 3.54% | 1 |
-| JavaScript | 509,721 | 1.89% | 1 |
-| CSS | 223,754 | 0.83% | 0 |
+| Python | 25,227,517 | 92.73% | 4 |
+| TypeScript | 954,291 | 3.51% | 1 |
+| JavaScript | 509,721 | 1.87% | 1 |
+| CSS | 223,754 | 0.82% | 0 |
 | Astro | 110,328 | 0.41% | 0 |
 | C++ | 56,702 | 0.21% | 1 |
 | Vue | 35,229 | 0.13% | 1 |
 | Swift | 35,226 | 0.13% | 0 |
-| Shell | 33,811 | 0.13% | 0 |
+| Shell | 33,811 | 0.12% | 0 |
 | PowerShell | 13,902 | 0.05% | 0 |
 | Dockerfile | 4,361 | 0.02% | 0 |
 | Mako | 580 | 0.00% | 0 |
