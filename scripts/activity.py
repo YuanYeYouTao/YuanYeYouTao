@@ -59,6 +59,8 @@ def report(d):
             "and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ "
             "from the GitHub calendar. Only aggregate results appear here."
         )
+        if d.get("breakdown_only"):
+            note = "Only the category counts are supplemented; the calendar and total are unchanged. " + note
     elif d.get("official_private"):
         note = "Includes private contributions as counted by GitHub for the account owner."
     else:

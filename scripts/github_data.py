@@ -77,25 +77,29 @@ def fetch() -> dict:
         ),
     }
 
-    has_private = history["hasAnyRestrictedContributions"] or any(
+    visible_private = any(
         entry["repository"]["isPrivate"]
         for key, groups in history.items()
         if key.endswith("ByRepository")
         for entry in groups
     )
+    restricted = history["hasAnyRestrictedContributions"]
+    has_private = restricted or visible_private
     if os.environ.get("PROFILE_AUTH") == "owner":
         if not has_private and os.environ.get("PRIVATE_ACTIVITY"):
             raise ValueError("Cannot verify private visibility with the configured profile reader")
         stats["official_private"] = has_private
-    elif not has_private and (snapshot := os.environ.get("PRIVATE_ACTIVITY")):
-        # Never add local estimates on top of a calendar with private activity.
+    elif not visible_private and (snapshot := os.environ.get("PRIVATE_ACTIVITY")):
+        # Restricted contributions count toward the calendar, not the visible breakdown.
         private = json.loads(snapshot)
         daily = dict(stats["days"])
         for key in ("commits", "prs", "issues", "reviews"):
             for day, count in private[key].items():
                 if day in daily:
-                    daily[day] += count
+                    if not restricted:
+                        daily[day] += count
                     stats[key] += count
         stats["days"] = list(daily.items())
+        stats["breakdown_only"] = restricted
         stats["private_as_of"] = private["as_of"]
     return stats
