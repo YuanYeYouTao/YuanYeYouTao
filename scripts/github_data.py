@@ -87,9 +87,8 @@ def fetch() -> dict:
         if not has_private and os.environ.get("PRIVATE_ACTIVITY"):
             raise ValueError("Cannot verify private visibility with the configured profile reader")
         stats["official_private"] = has_private
-    elif snapshot := os.environ.get("PRIVATE_ACTIVITY"):
-        if has_private:
-            raise ValueError("GitHub already includes private activity; remove the local supplement")
+    elif not has_private and (snapshot := os.environ.get("PRIVATE_ACTIVITY")):
+        # Never add local estimates on top of a calendar with private activity.
         private = json.loads(snapshot)
         daily = dict(stats["days"])
         for key in ("commits", "prs", "issues", "reviews"):
