@@ -6,7 +6,7 @@
 
 | Contributions | Commits | Pull requests | Issues | Reviews |
 |---:|---:|---:|---:|---:|
-| 5,019 | 3,699 | 1,039 | 205 | 90 |
+| 5,022 | 3,699 | 1,040 | 206 | 90 |
 
 Only the category counts are supplemented; the calendar and total are unchanged. Includes an estimate of private activity through 2026-12-31. The supplement counts authored default-branch commits by unique hash, opened pull requests and issues, and submitted reviews in private non-forks. Its dates and eligibility can differ from the GitHub calendar. Only aggregate results appear here.
 
@@ -14,7 +14,7 @@ The current day stays open until the calendar advances. The sparkline shows dail
 
 ## Activity rank · S
 
-From 2026-01-02 through 2026-12-31, I earned **639.24 XP** or **12.29 XP per week**.
+From 2026-01-02 through 2026-12-31, I earned **639.38 XP** or **12.30 XP per week**.
 This personal scale tracks consistency over the last 52 weeks. It's independent of popularity and has no global leaderboard.
 
 Daily XP = min(5, log₂(1 + contributions)). Days with 1, 3, 7, 15 and 31 contributions earn 1, 2, 3, 4 and 5 XP.
@@ -46,12 +46,12 @@ These custom milestones reflect the current window. Stars count across all time.
 
 ## Public repositories
 
-43 stars across 11 owned public repositories, excluding forks.
+45 stars across 11 owned public repositories, excluding forks.
 Language counts are current totals. Primary language counts omit unclassified repositories.
 
 | Language | Code bytes | Share | Repos where primary |
 |:---|---:|---:|---:|
-| Python | 25,562,911 | 92.82% | 4 |
+| Python | 25,580,291 | 92.82% | 4 |
 | TypeScript | 954,291 | 3.46% | 1 |
 | JavaScript | 509,721 | 1.85% | 1 |
 | CSS | 223,754 | 0.81% | 0 |
